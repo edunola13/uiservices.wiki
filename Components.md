@@ -1,5 +1,5 @@
-Definición de Componentes
 En este documento definiremos cada uno de los proyectos que provee actualmente el servidor UI. Para cada proyecto definiremos cada uno de los componentes, temas y javascripts diciendo que es lo que son, lo que hacen y sus distintas configuración.
+
 Antes de empezar con la definición de componentes, una aclaración, muchos datos a completar siempre se repiten entre diferentes componentes, por lo tanto los vamos a definir a continuación:
 seccion: En caso de componentes que pueden ser compuestos, la sección indica que parte cargar. Si la cabecera o el pie. Entre los 2 irian todos sus hijos. Opciones: “cabecera”, “pie” o NULL. en el caso de NULL se carga todo
 button style: Define el estilo del botón. Las opciones son: default, primary, success, info, danger, warning y link. Por defecto default.
