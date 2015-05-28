@@ -442,5 +442,7 @@ width: ancho.
 height: alto.
 Temas
 Este provee un único tema con un único archivo css. el tema se llama tablero.
-JavaScripts
+
+## JavaScripts
+
 Provee un único javascripts con varios archivos css. Incluye JQuery y luego archivos específicos para los componentes es si.
